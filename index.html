@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>KURAI MUSIC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">KURAI<span>.</span></div>
+    <button class="profile">◉</button>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="subtitle">YOUR MUSIC. YOUR WORLD.</p>
+      <h1>Escucha<br>tu <span>universo.</span></h1>
+    </section>
+
+    <section class="search">
+      <span>⌕</span>
+      <input type="text" placeholder="Buscar canciones, artistas...">
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>Tu biblioteca</h2>
+        <span>LOCAL MUSIC</span>
+      </div>
+
+      <div class="categories">
+        <button class="active">Canciones</button>
+        <button>Álbumes</button>
+        <button>Artistas</button>
+      </div>
+    </section>
+
+    <section class="empty">
+      <div class="music-icon">♫</div>
+      <h3>Tu música comienza aquí</h3>
+      <p>Concede acceso a tus archivos musicales para descubrir tu biblioteca.</p>
+      <button class="primary" id="accessMusic">
+        ACCEDER A MI MÚSICA
+      </button>
+      <small>SOLO ARCHIVOS LOCALES</small>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="nav-item selected">⌂<small>Inicio</small></div>
+    <div class="nav-item">♫<small>Música</small></div>
+    <div class="nav-item">▤<small>Listas</small></div>
+    <div class="nav-item">⚙<small>Ajustes</small></div>
+  </nav>
+
+  
+<!-- MINI REPRODUCTOR -->
+<div class="mini-player" id="miniPlayer">
+  <div class="mini-info" id="expandPlayer">
+    <div class="mini-cover">♫</div>
+    <div class="mini-text">
+      <strong id="miniTitle">Sin reproducción</strong>
+      <small id="miniArtist">Selecciona una canción</small>
+    </div>
+  </div>
+  <button id="miniPlay">▶</button>
+</div>
+
+<!-- REPRODUCTOR COMPLETO -->
+<div class="player-screen" id="playerScreen">
+  <div class="player-header">
+    <button id="closePlayer">⌄</button>
+    <span>NOW PLAYING</span>
+    <button id="playerMenu">⋮</button>
+  </div>
+
+  <div class="album-cover">
+    <div class="cover-art">♫</div>
+  </div>
+
+  <div class="track-info">
+    <div>
+      <h2 id="fullTitle">Sin reproducción</h2>
+      <p id="fullArtist">Artista desconocido</p>
+    </div>
+    <button id="favorite">♡</button>
+  </div>
+
+  <div class="progress">
+    <div class="progress-line">
+      <div class="progress-fill"></div>
+    </div>
+    <div class="time">
+      <span>0:00</span>
+      <span>0:00</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button>⇤</button>
+    <button class="main-play" id="fullPlay">▶</button>
+    <button>⇥</button>
+  </div>
+
+  <p class="player-footer">KURAI MUSIC · LOCAL PLAYER</p>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
